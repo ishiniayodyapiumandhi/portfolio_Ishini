@@ -2,6 +2,8 @@
 
 A responsive static portfolio built with React, Vite, Framer Motion, and Lucide React.
 
+Live site: [https://ishini.site](https://ishini.site)
+
 ## Development
 
 ```sh
@@ -10,6 +12,12 @@ npm run dev
 ```
 
 Run the production build and lint checks with `npm run build` and `npm run lint`.
+
+## Deployment and SEO
+
+- `npm run build` creates the static site in `dist/`. Deploy that directory to the configured S3/CloudFront origin, then invalidate CloudFront if needed to refresh cached files.
+- The canonical URL and Open Graph/Twitter metadata are in `index.html`. Keep them consistent if the site title, description, or domain changes.
+- Vite copies `public/robots.txt` and `public/sitemap.xml` to the root of `dist/`. Keep the sitemap URL and the sitemap directive in `robots.txt` aligned with the canonical domain.
 
 ## Updating portfolio content
 
